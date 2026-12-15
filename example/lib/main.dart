@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_advanced_avatar/flutter_advanced_avatar.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatefulWidget {
@@ -27,35 +27,35 @@ class _MyAppState extends State<MyApp> {
             shrinkWrap: true,
             crossAxisCount: 3,
             children: [
-              AdvancedAvatar(
+              const AdvancedAvatar(
                 name: 'John Doe',
                 statusColor: Colors.red,
               ),
-              AdvancedAvatar(
+              const AdvancedAvatar(
                 name: 'Smith Corey',
                 statusColor: Colors.green,
                 statusAlignment: Alignment.topRight,
               ),
-              AdvancedAvatar(
+              const AdvancedAvatar(
                 child: Icon(
                   Icons.account_circle,
                   color: Colors.white,
                   size: 40,
                 ),
               ),
-              AdvancedAvatar(
+              const AdvancedAvatar(
                 name: 'John Doe',
                 statusColor: Colors.red,
                 size: 40,
               ),
-              AdvancedAvatar(
+              const AdvancedAvatar(
                 name: 'Smith Corey',
                 statusColor: Colors.green,
                 statusAlignment: Alignment.topRight,
                 size: 80,
               ),
               AdvancedAvatar(
-                child: Icon(
+                child: const Icon(
                   Icons.account_circle,
                   color: Colors.white,
                   size: 40,
@@ -64,13 +64,13 @@ class _MyAppState extends State<MyApp> {
                 children: [
                   AlignCircular(
                     alignment: Alignment.topLeft,
-                    size: Size.square(32),
+                    size: const Size.square(32),
                     child: GestureDetector(
                       onTap: () => debugPrint('Close Tap'),
                       child: Container(
                         width: 32,
                         height: 32,
-                        decoration: BoxDecoration(
+                        decoration: const BoxDecoration(
                           shape: BoxShape.circle,
                           color: Colors.red,
                         ),
@@ -80,14 +80,14 @@ class _MyAppState extends State<MyApp> {
                             Divider.createBorderSide(context),
                           ),
                         ),
-                        child: Icon(Icons.close),
+                        child: const Icon(Icons.close),
                       ),
                     ),
                   ),
                 ],
               ),
               AdvancedAvatar(
-                child: Text('CMYK'),
+                child: const Text('CMYK'),
                 children: [
                   Align(
                     alignment: Alignment.topLeft,
@@ -125,11 +125,11 @@ class _MyAppState extends State<MyApp> {
               ),
               AdvancedAvatar(
                 statusColor: Colors.deepOrange,
-                image: AssetImage('assets/images/avatar.jpg'),
+                image: const AssetImage('assets/images/avatar.jpg'),
                 foregroundDecoration: BoxDecoration(
                   shape: BoxShape.circle,
                   border: Border.all(
-                    color: Colors.deepOrange.withOpacity(0.75),
+                    color: Colors.deepOrange.withValues(alpha: 0.75),
                     width: 5.0,
                   ),
                 ),
@@ -137,8 +137,8 @@ class _MyAppState extends State<MyApp> {
               AdvancedAvatar(
                 statusSize: 16,
                 statusColor: Colors.green,
-                image: AssetImage('assets/images/avatar.jpg'),
-                decoration: BoxDecoration(
+                image: const AssetImage('assets/images/avatar.jpg'),
+                decoration: const BoxDecoration(
                   shape: BoxShape.circle,
                   boxShadow: [
                     BoxShadow(
@@ -162,7 +162,7 @@ class _MyAppState extends State<MyApp> {
                         color: Colors.red,
                         shape: BoxShape.circle,
                       ),
-                      child: Text(
+                      child: const Text(
                         '12',
                         style: TextStyle(
                           fontSize: 10,
