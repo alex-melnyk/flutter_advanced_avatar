@@ -15,6 +15,7 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
+      - run: dart pub publish --dry-run
       - run: dart format --output=none --set-exit-if-changed .
       - run: flutter analyze --no-fatal-infos
       - name: Test
@@ -24,4 +25,3 @@ jobs:
           else
             echo "No test directory, skipping."
           fi
-      - run: dart pub publish --dry-run
